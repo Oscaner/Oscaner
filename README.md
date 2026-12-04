@@ -21,8 +21,8 @@
 
 | 🤖 Agent 开发 | 🌱 开源维护 |
 | --- | --- |
-| cdd-first 方法论 · AI coding skills | skills · homebrew-chinese · nodite |
-| [→ 看项目](#featured-projects) | [→ 看组织](https://github.com/nodite) |
+| cdd-first 方法论 · AI coding skills | skills · homebrew-chinese · Brewforge |
+| [→ 看项目](#featured-projects) | [→ 看组织](https://github.com/Brewforge) |
 
 | 📣 写点运营 | 📜 读点国学 |
 | --- | --- |
@@ -84,12 +84,12 @@ const oscaner = {
 <tr>
 <td width="50%" valign="top" align="center">
 
-**[nodite](https://github.com/nodite)**
+**[weapp-sqlite](https://github.com/weapp-sqlite/weapp-sqlite)**
 
-开源组织 · nodite-light 144★（已归档）、RedNote-MCP、dify-oapi2
+参与开发 · 小程序 / Web 宿主可插拔 SQLite driver
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Org-A855F7?style=flat-square" alt="Org" />
+<img src="https://img.shields.io/badge/MIT-97CA00?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="MIT" />
 
 </td>
 <td width="50%" valign="top" align="center">
@@ -113,7 +113,6 @@ const oscaner = {
 [llm-guard](https://github.com/protectai/llm-guard) ·
 [dify-plugin-daemon](https://github.com/langgenius/dify-plugin-daemon) ·
 [dify-helm](https://github.com/BorisPolonsky/dify-helm) ·
-[weapp-sqlite](https://github.com/weapp-sqlite/weapp-sqlite) ·
 [ansible-role-p10k](https://github.com/diodonfrost/ansible-role-p10k)
 
 **提过 issue**：
